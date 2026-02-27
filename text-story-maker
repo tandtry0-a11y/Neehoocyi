@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" class="__variable_b5e9cc __variable_e2c820">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="/_next/static/media/6905431624c34d00-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/93f479601ee12b01-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/05f970ec0bd776d8-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/0c526091e2cbdcaf-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/1fe05f8c46e9977c-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/2f968d8fa37d003d-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/401536ba6ac57b4b-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/548d4a6452851abd-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/59086a93cebe8094-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/61737171c917ddf3-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/7aa35bcef8fce17b-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/8360eb76cbf3c3fd-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/90cb4c83bb692c13-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/981f1daddbf10233-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/9b4143d65d96f8b3-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/bba5b41727e44372-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/bdba0e99903b3d28-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/bf273aca3d6b346f-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/c38b5fc2b03d087a-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="preload" href="/_next/static/media/e3ee27f8ecd3e0f3-s.p.woff2" as="font" crossorigin="" type="font/woff2">
+  <link rel="stylesheet" href="/_next/static/css/5ec331ea29486f24.css" data-precedence="next">
+  <link rel="stylesheet" href="/_next/static/css/6daac7c49095ddcd.css" data-precedence="next">
+  <link rel="stylesheet" href="/_next/static/css/84fb4b3368bf70cc.css" data-precedence="next">
+  <link rel="preload" as="script" fetchpriority="low" href="/_next/static/chunks/webpack-ae6ff331ab7d65b2.js">
+  <script src="/_next/static/chunks/4bd1b696-b6a22ff0d22811eb.js" async></script>
+  <script src="/_next/static/chunks/1684-8cecdaf9eea41402.js" async></script>
+  <script src="/_next/static/chunks/main-app-ad1117c046c5fe6b.js" async></script>
+  <script src="/_next/static/chunks/app/layout-9f6b4c579020c07a.js" async></script>
+  <script src="/_next/static/chunks/f97e080b-f36865f80f36bd13.js" async></script>
+  <script src="/_next/static/chunks/f8025e75-61482ab13d0bb164.js" async></script>
+  <script src="/_next/static/chunks/59650de3-2ec2384fd14b92dc.js" async></script>
+  <script src="/_next/static/chunks/52ab8b6c-85b35789b5278d53.js" async></script>
+  <script src="/_next/static/chunks/795d4814-386079616bb6ddd5.js" async></script>
+  <script src="/_next/static/chunks/c916193b-60499b5fad098fa9.js" async></script>
+  <script src="/_next/static/chunks/5221-e7aadb3bf168edcc.js" async></script>
+  <script src="/_next/static/chunks/3284-9d60ad495f3a4de6.js" async></script>
+  <script src="/_next/static/chunks/3774-98650d2f5008c640.js" async></script>
+  <script src="/_next/static/chunks/app/text-story-maker/page-e0c46e17dea2142c.js" async></script>
+  <link rel="preload" href="https://www.googletagmanager.com/gtag/js?id=G-FM8D1WPKM7" as="script">
+  <meta name="next-size-adjust" content="">
+  <title>Text Story Maker - DevToolKit</title>
+  <meta name="description" content="Text Story Maker is a powerful tool to create engaging and customized text stories with ease. Crafted by DevToolKit, it lets you personalize fonts, colors, and backgrounds to make your stories truly stand out.">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="keywords" content="tools,utilities,web tools,online tools,developer tools">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://devtoolkit.vercel.app/text-story-maker">
+  <meta name="google-site-verification" content="4CyrCxZi9TWgvS-GzB1QUhgEl0bKoIzT36368e_vlx0">
+  <meta property="og:title" content="Text Story Maker - DevToolKit">
+  <meta property="og:description" content="Text Story Maker is a powerful tool to create engaging and customized text stories with ease. Crafted by DevToolKit, it lets you personalize fonts, colors, and backgrounds to make your stories truly stand out.">
+  <meta property="og:url" content="https://devtoolkit.vercel.app/text-story-maker">
+  <meta property="og:site_name" content="DevToolKit">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://devtoolkit.vercel.app/images/thumbnail.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@devtoolkit">
+  <meta name="twitter:title" content="Text Story Maker - DevToolKit">
+  <meta name="twitter:description" content="Text Story Maker is a powerful tool to create engaging and customized text stories with ease. Crafted by DevToolKit, it lets you personalize fonts, colors, and backgrounds to make your stories truly stand out.">
+  <meta name="twitter:image" content="https://devtoolkit.vercel.app/images/thumbnail.png">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script>document.querySelectorAll('body link[rel="icon"], body link[rel="apple-touch-icon"]').forEach(el => document.head.appendChild(el))</script>
+  <script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" nomodule=""></script>
+ </head>
+ <body>
+  <div class="mx-auto max-w-[540px]">
+   <div class="relative h-screen w-full bg-black/85 flex flex-col">
+    <header class="xs:p-4 absolute top-0 right-0 z-40 w-full p-2" aria-label="Story maker toolbar">
+     <div class="flex items-center justify-between gap-2">
+      <button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Return to main application page" aria-hidden="false">
+       <svg stroke="currentColor" fill="none" stroke-width="0" viewbox="0 0 24 24" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+        <path d="M1.02698 11.9929L5.26242 16.2426L6.67902 14.8308L4.85766 13.0033L22.9731 13.0012L22.9728 11.0012L4.85309 11.0033L6.6886 9.17398L5.27677 7.75739L1.02698 11.9929Z" fill="currentColor"></path>
+       </svg><span class="sr-only">Return to main application page</span></button>
+      <div class="ml-auto flex items-center gap-1.5" aria-label="Story editing tools">
+       <button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Show Text Formatting Options" aria-hidden="false" aria-pressed="false">
+        <svg stroke="currentColor" fill="none" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+         <path d="M3 16v-6a2 2 0 1 1 4 0v6"></path><path d="M3 13h4"></path><path d="M10 8v6a2 2 0 1 0 4 0v-1a2 2 0 1 0 -4 0v1"></path><path d="M20.732 12a2 2 0 0 0 -3.732 1v1a2 2 0 0 0 3.726 1.01"></path>
+        </svg><span class="sr-only">Show Text Formatting Options</span></button><button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Show Background Fill Options" aria-hidden="false" aria-pressed="false">
+        <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewbox="0 0 256 256" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+         <path d="M216,24H72A40,40,0,0,0,32,64v72a24,24,0,0,0,24,24h48l-7.89,46.67A8.42,8.42,0,0,0,96,208a32,32,0,0,0,64,0,8.42,8.42,0,0,0-.11-1.33L152,160h48a24,24,0,0,0,24-24V32A8,8,0,0,0,216,24ZM72,40H176V80a8,8,0,0,0,16,0V40h16v72H48V64A24,24,0,0,1,72,40Z"></path>
+        </svg><span class="sr-only">Show Background Fill Options</span></button>
+       <div class="relative" role="navigation" aria-label="Menu">
+        <button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Frame Size Options" aria-hidden="false" aria-expanded="false" aria-haspopup="true">
+         <svg stroke="currentColor" fill="none" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 7l16 0"></path><path d="M4 17l16 0"></path><path d="M7 4l0 16"></path><path d="M17 4l0 16"></path>
+         </svg><span class="sr-only">Frame Size Options</span></button>
+       </div>
+       <div class="relative" role="navigation" aria-label="Menu">
+        <button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Download Image Options" aria-hidden="false" aria-expanded="false" aria-haspopup="true">
+         <svg stroke="currentColor" fill="none" stroke-width="2" viewbox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 18a3.5 3.5 0 0 0 0 -7h-1a5 4.5 0 0 0 -11 -2a4.6 4.4 0 0 0 -2.1 8.4"></path><path d="M12 13l0 9"></path><path d="M9 19l3 3l3 -3"></path>
+         </svg><span class="sr-only">Download Image Options</span></button>
+       </div><button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Show preview of your story without editing controls" aria-hidden="false">
+        <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewbox="0 0 24 24" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+         <path fill="none" d="M0 0h24v24H0V0z"></path><path d="M2.81 2.81 1.39 4.22l2.27 2.27A9.91 9.91 0 0 0 2 12c0 5.52 4.48 10 10 10 2.04 0 3.93-.61 5.51-1.66l2.27 2.27 1.41-1.41L2.81 2.81zM12 20c-4.41 0-8-3.59-8-8 0-1.48.41-2.86 1.12-4.06l10.94 10.94C14.86 19.59 13.48 20 12 20zM7.94 5.12 6.49 3.66A9.91 9.91 0 0 1 12 2c5.52 0 10 4.48 10 10 0 2.04-.61 3.93-1.66 5.51l-1.46-1.46A7.869 7.869 0 0 0 20 12c0-4.41-3.59-8-8-8-1.48 0-2.86.41-4.06 1.12z"></path>
+        </svg><span class="sr-only">Show preview of your story without editing controls</span></button>
+      </div>
+     </div>
+    </header>
+    <footer aria-label="Story formatting options" role="region"></footer>
+    <div class="">
+     <main aria-label="Story content area" id="main-content" role="main" class="relative z-10 h-auto w-full origin-top-left transform">
+      <div aria-label="Story canvas with 9/16 aspect ratio" class="relative z-10 w-full overflow-hidden p-10 flex flex-col items-center justify-center bg-[linear-gradient(60deg,_#f79533,_#f37055,_#ef4e7b,_#a166ab,_#5073b8,_#1098ad,_#07b39b,_#6fba82)] !aspect-[9/16]" style="padding:calc(var(--spacing) * 10)">
+       <div id="editable-content" role="textbox" contenteditable="true" tabindex="0" spellcheck="false" aria-multiline="true" aria-label="Edit story text content" aria-describedby="content-description" class="min-h-10 w-full min-w-1 [&amp;>*]:min-w-1 flex flex-col items-center justify-center outline-none user-select-none h-full !text-center !items-center __className_12239e text-white" style="font-size:1.5rem;line-height:1.3;letter-spacing:0px"></div><span id="content-description" class="sr-only">Type or paste your story text here. Use the toolbar to format the text.</span>
+      </div>
+     </main>
+    </div>
+    <div class="absolute bottom-4 left-4 z-20">
+     <button type="button" class="inline-flex shrink-0 items-center justify-center relative shadow text-base font-semibold whitespace-nowrap cursor-pointer outline-none focus-visible:outline-none active:scale-95 disabled:pointer-events-none disabled:opacity-50 transition-all duration-200 ease-in-out p-1 xs:size-12 size-11 rounded-full bg-neutral-900 text-white" aria-label="Create a new text story" aria-hidden="false">
+      <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewbox="0 0 256 256" class="size-6" aria-hidden="true" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+       <path d="M232.49,55.51l-32-32a12,12,0,0,0-17,0l-96,96A12,12,0,0,0,84,128v32a12,12,0,0,0,12,12h32a12,12,0,0,0,8.49-3.51l96-96A12,12,0,0,0,232.49,55.51ZM192,49l15,15L196,75,181,60Zm-69,99H108V133l56-56,15,15Zm105-7.43V208a20,20,0,0,1-20,20H48a20,20,0,0,1-20-20V48A20,20,0,0,1,48,28h67.43a12,12,0,0,1,0,24H52V204H204V140.57a12,12,0,0,1,24,0Z"></path>
+      </svg><span class="sr-only">Create New Story</span></button>
+    </div>
+    <div id="tool-info" class="absolute right-4 bottom-4 z-50 bg-neutral-900/75 p-6 py-2 text-white" aria-label="About this tool" role="complementary">
+     <div class="flex flex-col items-start">
+      <h1 class="mb-0 text-2xl leading-normal font-semibold tracking-wide __className_05bc45">Text Story Maker</h1>
+      <p class="text-accent-foreground -mt-2 text-lg leading-normal __className_84d9cc">A tool by DevToolKit</p>
+     </div>
+    </div>
+   </div>
+  </div><!--$--><!--/$--><!--$--><!--/$-->
+  <script src="/_next/static/chunks/webpack-ae6ff331ab7d65b2.js" async></script>
+  <script>(self.__next_f=self.__next_f||[]).push([0])</script>
+  <script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[6259,[\"7177\",\"static/chunks/app/layout-9f6b4c579020c07a.js\"],\"GoogleAnalytics\"]\n3:I[7555,[],\"\"]\n4:I[1295,[],\"\"]\n5:I[7549,[\"4506\",\"static/chunks/f97e080b-f36865f80f36bd13.js\",\"5897\",\"static/chunks/f8025e75-61482ab13d0bb164.js\",\"2150\",\"static/chunks/59650de3-2ec2384fd14b92dc.js\",\"7128\",\"static/chunks/52ab8b6c-85b35789b5278d53.js\",\"5479\",\"static/chunks/795d4814-386079616bb6ddd5.js\",\"3603\",\"static/chunks/c916193b-60499b5fad098fa9.js\",\"5221\",\"static/chunks/5221-e7aadb3bf168edcc.js\",\"3284\",\"static/chunks/3284-9d60ad495f3a4de6.js\",\"3774\",\"static/chunks/3774-98650d2f5008c640.js\",\"4593\",\"static/chunks/app/text-story-maker/page-e0c46e17dea2142c.js\"],\"default\"]\n6:I[9665,[],\"MetadataBoundary\"]\n8:I[9665,[],\"OutletBoundary\"]\nb:I[4911,[],\"AsyncMetadataOutlet\"]\nd:I[9665,[],\"ViewportBoundary\"]\nf:I[6614,[],\"\"]\n:HL[\"/_next/static/media/6905431624c34d00-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/93f479601ee12b01-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/css/5ec331ea29486f24.css\",\"style\"]\n:HL[\"/_next/static/css/6daac7c49095ddcd.css\",\"style\"]\n:HL[\"/_next/static/media/05f970ec0bd776d8-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/0c526091e2cbdcaf-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/1fe05f8c46e9977c-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/2f968d8fa37d003d-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/401536ba6ac57b4b-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/548d4a6452851abd-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/59086a93cebe8094-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/61737171c917ddf3-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/7aa35bcef8fce17b-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next"])</script>
+  <script>self.__next_f.push([1,"/static/media/8360eb76cbf3c3fd-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/90cb4c83bb692c13-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/981f1daddbf10233-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/9b4143d65d96f8b3-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/bba5b41727e44372-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/bdba0e99903b3d28-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/bf273aca3d6b346f-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/c38b5fc2b03d087a-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/e3ee27f8ecd3e0f3-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/css/84fb4b3368bf70cc.css\",\"style\"]\n"])</script>
+  <script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"z7SEobwtQqB1_BmZJKxyW\",\"p\":\"\",\"c\":[\"\",\"text-story-maker\"],\"i\":false,\"f\":[[[\"\",{\"children\":[\"text-story-maker\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],[\"\",[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/5ec331ea29486f24.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/6daac7c49095ddcd.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"__variable_b5e9cc __variable_e2c820\",\"children\":[[\"$\",\"head\",null,{\"children\":[\"$\",\"$L2\",null,{\"gaId\":\"G-FM8D1WPKM7\"}]}],[\"$\",\"body\",null,{\"children\":[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]]}]]}],{\"children\":[\"text-story-maker\",[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L3\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[\"__PAGE__\",[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"div\",null,{\"className\":\"mx-auto max-w-[540px]\",\"children\":[\"$\",\"$L5\",null,{}]}],[\"$\",\"$L6\",null,{\"children\":\"$L7\"}],[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/84fb4b3368bf70cc.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"$L8\",null,{\"children\":[\"$L9\",\"$La\",[\"$\",\"$Lb\",null,{\"promise\":\"$@c\"}]]}]]}],{},null,false]},null,false]},null,false],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$1\",\"3FltuqdtvVrLfRXlMVyOy\",{\"children\":[[\"$\",\"$Ld\",null,{\"children\":\"$Le\"}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}],null]}],false]],\"m\":\"$undefined\",\"G\":[\"$f\",\"$undefined\"],\"s\":false,\"S\":true}\n"])</script>
+  <script>self.__next_f.push([1,"10:\"$Sreact.suspense\"\n11:I[4911,[],\"AsyncMetadata\"]\n7:[\"$\",\"$10\",null,{\"fallback\":null,\"children\":[\"$\",\"$L11\",null,{\"promise\":\"$@12\"}]}]\n"])</script>
+  <script>self.__next_f.push([1,"a:null\n"])</script>
+  <script>self.__next_f.push([1,"e:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n9:null\n"])</script>
+  <script>self.__next_f.push([1,"12:{\"metadata\":[[\"$\",\"title\",\"0\",{\"children\":\"Text Story Maker - DevToolKit\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Text Story Maker is a powerful tool to create engaging and customized text stories with ease. Crafted by DevToolKit, it lets you personalize fonts, colors, and backgrounds to make your stories truly stand out.\"}],[\"$\",\"link\",\"2\",{\"rel\":\"manifest\",\"href\":\"/site.webmanifest\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"meta\",\"3\",{\"name\":\"keywords\",\"content\":\"tools,utilities,web tools,online tools,developer tools\"}],[\"$\",\"meta\",\"4\",{\"name\":\"robots\",\"content\":\"index, follow\"}],[\"$\",\"link\",\"5\",{\"rel\":\"canonical\",\"href\":\"https://devtoolkit.vercel.app/text-story-maker\"}],[\"$\",\"meta\",\"6\",{\"name\":\"google-site-verification\",\"content\":\"4CyrCxZi9TWgvS-GzB1QUhgEl0bKoIzT36368e_vlx0\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:title\",\"content\":\"Text Story Maker - DevToolKit\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:description\",\"content\":\"Text Story Maker is a powerful tool to create engaging and customized text stories with ease. Crafted by DevToolKit, it lets you personalize fonts, colors, and backgrounds to make your stories truly stand out.\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:url\",\"content\":\"https://devtoolkit.vercel.app/text-story-maker\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:site_name\",\"content\":\"DevToolKit\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:locale\",\"content\":\"en_US\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:image\",\"content\":\"https://devtoolkit.vercel.app/images/thumbnail.png\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:image:width\",\"content\":\"512\"}],[\"$\",\"meta\",\"14\",{\"property\":\"og:image:height\",\"content\":\"512\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:creator\",\"content\":\"@devtoolkit\"}],[\"$\",\"meta\",\"18\",{\"name\":\"twitter:title\",\"content\":\"Text Story Maker - DevToolKit\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:description\",\"content\":\"Text Story Maker is a powerful tool to create engaging and customized text stories with ease. Crafted by DevToolKit, it lets you personalize fonts, colors, and backgrounds to make your stories truly stand out.\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:image\",\"content\":\"https://devtoolkit.vercel.app/images/thumbnail.png\"}],[\"$\",\"link\",\"21\",{\"rel\":\"icon\",\"href\":\"/favicon.ico\",\"type\":\"image/x-icon\",\"sizes\":\"16x16\"}],[\"$\",\"link\",\"22\",{\"rel\":\"icon\",\"href\":\"/favicon.ico\"}],[\"$\",\"link\",\"23\",{\"rel\":\"apple-touch-icon\",\"href\":\"/apple-touch-icon.png\"}]],\"error\":null,\"digest\":\"$undefined\"}\n"])</script>
+  <script>self.__next_f.push([1,"c:{\"metadata\":\"$12:metadata\",\"error\":null,\"digest\":\"$undefined\"}\n"])</script>
+ </body>
+</html>

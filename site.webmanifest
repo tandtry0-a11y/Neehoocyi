@@ -1,0 +1,25 @@
+{
+  "name": "DevToolKit",
+  "short_name": "DevToolKit",
+  "description": "A powerful collection of free online developer tools to boost productivity. From code optimization to text transformation, find all the tools you need.",
+  "id": "/",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#0F172A",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/"
+}

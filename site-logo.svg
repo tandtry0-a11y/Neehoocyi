@@ -1,0 +1,14 @@
+<svg width="791" height="160" viewBox="0 0 791 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left badge block with rounded corners -->
+  <rect width="160" height="160" rx="20" fill="#0F172A"/>
+  <!-- Code icon: < / > -->
+  <text x="12" y="112" font-family="'Courier New', monospace" font-size="88" font-weight="900" fill="#38BDF8">&lt;/&gt;</text>
+  <!-- Dev in dark -->
+  <text x="182" y="108" font-family="'Segoe UI', Arial, sans-serif" font-size="80" font-weight="800" fill="#0F172A" letter-spacing="-1">Dev</text>
+  <!-- Tool in blue accent -->
+  <text x="342" y="108" font-family="'Segoe UI', Arial, sans-serif" font-size="80" font-weight="800" fill="#38BDF8" letter-spacing="-1">Tool</text>
+  <!-- Kit in dark -->
+  <text x="572" y="108" font-family="'Segoe UI', Arial, sans-serif" font-size="80" font-weight="800" fill="#0F172A" letter-spacing="-1">Kit</text>
+  <!-- Bottom accent line -->
+  <rect x="182" y="122" width="578" height="8" rx="4" fill="#38BDF8"/>
+</svg>
